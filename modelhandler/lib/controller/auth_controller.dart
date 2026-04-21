@@ -1,5 +1,4 @@
 import 'package:modelhandler/model/userauth_model.dart';
-import 'package:modelhandler/model/users_model.dart';
 import 'package:supabase_flutter/supabase_flutter.dart' hide User;
 
 class AuthController {
